@@ -1,0 +1,3 @@
+Cryptocurrency Market Intelligence ETL Pipeline
+
+Data Source: CoinGecko Public API (Top 100 Cryptocurrencies)
